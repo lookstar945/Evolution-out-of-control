@@ -1,0 +1,47 @@
+[
+  {
+    "file": "assets/gen/districts.webp",
+    "sha": "5a56d87bab48e41af71707e03220d462fc2e1bff",
+    "size": 246468
+  },
+  {
+    "file": "assets/gen/rise.webp",
+    "sha": "8834501db9c734562d3159bfb9a637bc63bec8cb",
+    "size": 261194
+  },
+  {
+    "file": "assets/gen/geckos.webp",
+    "sha": "ca57a6363d08026aa8f6c316b53a704ba90b17df",
+    "size": 135092
+  },
+  {
+    "file": "assets/gen/ants.webp",
+    "sha": "2f017d2e6155d048e25ee6b5e3db516f7cdc2d55",
+    "size": 175124
+  },
+  {
+    "file": "assets/gen/roaches.webp",
+    "sha": "5dda0f51fc37d85226e47969d16fe99d688e6535",
+    "size": 184528
+  },
+  {
+    "file": "assets/gen/rooftops.webp",
+    "sha": "b5fc1944626cb17905933a0be9d52d9f50371bb7",
+    "size": 250460
+  },
+  {
+    "file": "assets/gen/dawn.webp",
+    "sha": "226b6bec839ba4958b0053f362426c4e79468a18",
+    "size": 174030
+  },
+  {
+    "file": "assets/gen/guardians.webp",
+    "sha": "10afb3123b3c83931fd858ba3061d80ef0cb475c",
+    "size": 123606
+  },
+  {
+    "file": "index.html",
+    "sha": "45604d3f98f8c807951662d393e28596b3fa1984",
+    "size": 321247
+  }
+]

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN" data-ga-flow="off" data-ga-state="ready" data-ga-turn="turn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#091832">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="从停电的小卖部出发，和蜗牛、壁虎、小蚁、小强穿过 16 站，传递一颗发光的橡果，点亮屋顶花园。">
+<meta property="og:title" content="末日异变 · 进化失控 | 屋顶花园">
+<meta property="og:description" content="一颗发光的橡果，四位小伙伴。接力上屋顶，看你能点亮几盏灯。">
+<title>末日异变 · 进化失控 | 屋顶花园</title>
+<link rel="icon" href="assets/gen/snail/plain.png">
+<link rel="stylesheet" href="relay.css">
+<script defer src="ga-kernel.js"></script>
+<script defer src="sound.js"></script>
+<script defer src="relay-stages.js"></script>
+<script defer src="relay.js"></script>
+<script defer src="relay-album.js"></script>
+<script defer src="relay-art.js"></script>
+<script defer src="relay-tools.js"></script>
+<script defer src="relay-road.js"></script>
+<script defer src="relay-finale.js"></script>
+<script defer src="relay-ui.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body>
+<main id="app">
+ <section id="cover" data-ga-run-ready>
+  <div id="corner"><button class="plaque" id="options" aria-label="声音与操作"><span aria-hidden="true">⚙</span> <span id="optionsText">设置</span> <small>V5.0</small></button><button class="plaque" id="sound" aria-pressed="true"><span id="soundText">声音</span><span aria-hidden="true">♫</span></button></div>
+  <div class="logo"><span class="series" id="series">末 日 异 变</span>
+   <h1 id="title" data-ga-copy="title">进化失控</h1>
+   <h2 id="subtitle">屋 顶 花 园</h2>
+  </div>
+  <div id="modes">
+   <button id="relayStart" class="primary" data-ga-ui="start" disabled><canvas id="relayIcon" width="136" height="120"></canvas><span>正在集合…</span><i>▶</i></button>
+   <div id="shortcuts"><button class="plaque" id="today" disabled>每日同路</button><button class="plaque" id="album" disabled>屋顶图鉴</button><button class="plaque" id="journal" disabled>旅途手记</button></div>
+   <p id="homeSave" role="status"></p>
+  </div>
+ </section>
+</main>
+<div hidden><input id="bgm" type="checkbox" checked><input id="sfx" type="checkbox" checked><input id="soft" type="checkbox"></div>
+<main id="relay" hidden>
+ <div id="tTop">
+  <div id="tTitle"><small id="tAct"></small><b id="tName"></b></div>
+  <div id="tProgress"></div>
+  <button class="plaque" id="tStar" hidden><canvas id="tVisitor"></canvas><span id="tBeacon"></span></button>
+  <nav><button id="tGuide" class="tool">?</button><button id="tPause" data-ga-ui="pause" class="tool">Ⅱ</button></nav>
+ </div>
+ <div id="tStats" data-ga-hud><b id="tSteps"></b><b id="tCharge"></b><span id="tMarks"></span><b id="tJars"></b></div>
+ <div id="tBoard"><canvas id="tMap" data-ga-world width="900" height="900" role="button" tabindex="0" aria-describedby="tHint"></canvas><button id="tTarget" hidden></button><div id="tSimple" hidden></div></div>
+ <div id="tTeam"></div>
+ <div id="tPrompt"><div id="tPreview" role="status" hidden></div><b id="tObjective"></b><span id="tHint" role="status"></span></div>
+ <div id="tKeys"><button class="plaque" id="tUndo"></button><button class="plaque" id="tThink"></button><button class="plaque" id="tCombo"></button><button class="primary" id="tPass"></button></div>
+</main>
+<dialog id="tPop" aria-labelledby="tHead">
+ <div id="tInside">
+  <div id="tTag"></div>
+  <div id="tScene"><canvas id="tHero"></canvas><canvas id="tThing"></canvas></div>
+  <h2 id="tHead"></h2><div id="tBody"></div>
+  <div id="tActions"></div><div id="tNotice" role="status"></div>
+ </div>
+</dialog>
+<dialog id="tPrefs" aria-labelledby="prefsTitle">
+ <h2 id="prefsTitle" tabindex="-1"></h2><div id="prefsBody"></div>
+</dialog>
+<dialog id="tRepair" aria-label="恢复本机副本"></dialog>
+<noscript>需要开启 JavaScript 才能开始游戏。</noscript>
+</body></html>

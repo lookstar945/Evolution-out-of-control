@@ -1,0 +1,282 @@
+/* V3 — shared title and the gecko's night shift */
+#cover:after{display:none}
+#cover .logo h1,#cover .logo h2,#cover .series{margin-right:45vw!important}
+#cover .logo{padding-top:max(74px,9dvh)}
+#departures #geckoStart{padding-left:.5em}
+#geckoIcon{width:2.8em;height:2.2em;filter:drop-shadow(0 2px #702739)}
+#departures #wildStart{color:#a0fce2}
+#quick #longRun{padding:10px 16px 13px;font-size:clamp(.9rem,1.25vw,1.1rem);min-width:0;min-height:0;letter-spacing:.01em}
+#quick button{white-space:nowrap;justify-content:center}
+@media(max-aspect-ratio:4/5){
+ #cover .logo h1,#cover .logo h2,#cover .series{margin-right:0!important}
+ #cover{background-size:auto 61%;background-position:55% 44%}
+ #cover .logo{padding-top:max(61px,8.5dvh)}
+ #cover:before{background:linear-gradient(#080f25 0,#132b42 17%,transparent 31% 63%,#0b213a 79%,#061728)}
+}
+@media(max-width:600px){
+ #modes #quick{gap:9px}
+ #modes #quick button,#modes #quick #longRun{font-size:clamp(.72rem,3.28vw,.97rem);padding:7px 9px 11px;min-width:0;min-height:41px;letter-spacing:0}
+}
+@media(max-width:369px){
+ #modes #quick button,#modes #quick #longRun{font-size:3.16vw;padding-inline:6px}
+}
+@media(max-height:540px) and (min-aspect-ratio:1/1){
+ #cover .logo{padding-top:12dvh}
+ #cover .logo h1{font-size:min(7.6vw,15dvh)}
+ #cover .logo h2{font-size:min(2.2vw,4dvh)}
+ #cover .series{font-size:clamp(.78rem,1.78vw,1rem)}
+ #modes{gap:15px}
+ #modes #quick button,#modes #quick #longRun{font-size:clamp(.63rem,1.6vw,.9rem);min-height:36px;padding:6px 8px 9px}
+}
+@media(max-height:540px) and (max-width:760px) and (min-aspect-ratio:1/1){
+ #modes{flex-direction:column;gap:12px;bottom:5dvh}
+ #modes #quick button,#modes #quick #longRun{font-size:.77rem}
+}
+#gek{
+ --rail:clamp(56px,8dvh,76px);--note:clamp(42px,6dvh,58px);--deck:clamp(104px,13dvh,135px);
+ --st:max(6px,env(safe-area-inset-top));--sb:max(9px,env(safe-area-inset-bottom));
+ --size:min(calc(100vw - 8px),calc(100dvh - var(--rail) - var(--note) - var(--deck) - var(--st) - var(--sb) - 10px),864px);
+ isolation:isolate;position:fixed;inset:0;height:100dvh;display:grid;grid-template-rows:var(--rail) 1fr var(--note) var(--deck);
+ padding:var(--st) max(4px,env(safe-area-inset-right)) var(--sb) max(4px,env(safe-area-inset-left));overflow:hidden;
+ background:linear-gradient(#061429ab,#07244083 55%,#07132ae6),var(--gCity) center/cover;user-select:none;-webkit-user-select:none;touch-action:none
+}
+#gBar,#gControls,#gBar nav,#gActions{display:flex;align-items:center;gap:15px}
+#gBar,#gControls{width:min(100%,1080px);padding-inline:clamp(8px,2vw,24px);justify-self:center;justify-content:space-between}
+#gBar .plaque{padding:6px 15px 9px;gap:12px;font-size:clamp(1rem,1.3vw,1.22rem)}
+#gBar #gPlace{text-align:left;padding-left:8px;gap:7px}
+#gName,#gFloor{display:block;white-space:nowrap}
+#gFloor{color:#8dffdb;font-size:.76em}
+#gAvatar{width:51px}
+#gBag{font-variant-numeric:tabular-nums}
+#gBag i{width:15px;height:15px;background:#ffac30;border-radius:50%;box-shadow:inset -3px -3px #e76729,inset 2px 3px #ffdc82;position:relative;margin-right:-6px}
+#gBag i:before{content:'';height:5px;width:9px;background:#7cea79;position:absolute;left:8px;top:-3px}
+#gLife{color:#ff8082;letter-spacing:.1em}
+#gTime{font-family:monospace;font-size:1.1em}
+#gTicket{color:#88ffcd}#gTicket:empty{display:none}
+#gField{display:grid;place-items:center;min-height:0;position:relative}
+#gWorld{display:block;width:var(--size);height:var(--size);max-width:100%;touch-action:none;border-radius:8px;box-shadow:0 0 0 3px #050b21,0 12px 38px #031023e5;cursor:crosshair}
+#gCaption{align-self:center;justify-self:center;padding:8px 19px 11px;min-height:36px;font-size:clamp(.87rem,1.3vw,1.1rem);gap:15px;max-width:98%;line-height:1.2}
+#gMood{color:#ffce77;white-space:nowrap}
+#gHint{font-weight:700}
+#gek[data-warn=yes] #gCaption{background:#55263d;box-shadow:0 0 0 2px #ff935f}
+#gPad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 10px}
+#gPad button{width:clamp(43px,5.9dvh,62px);height:clamp(39px,5.3dvh,55px);font-size:1.15rem;color:#bdedeb;touch-action:none}
+#gPad [data-g=left]{grid-area:1/1/3/2;align-self:center}
+#gPad [data-g=right]{grid-area:1/3/3/4;align-self:center}
+#gPad [data-g=up]{grid-area:1/2}
+#gPad [data-g=down]{grid-area:2/2}
+#gActions button{padding:9px 16px 12px;min-height:56px;justify-content:center;gap:8px;font-size:1.13rem;touch-action:none}
+#gActions kbd{font-size:.7em;display:inline}
+#gTailIcon{width:35px;height:33px}
+#gek[data-ready=yes] [data-g=climb]{color:#abffcf;box-shadow:0 0 0 2px #81ffb6,0 5px 0 2px #054b49}
+#gek[data-tail=no] [data-g=tail]{filter:saturate(.22) brightness(.85)}
+#gTraits{color:#c6f7ef;font-weight:700;text-align:center;max-width:31vw;text-shadow:0 2px #111930}
+#gDialog{width:min(460px,92vw);overflow-y:auto;background:linear-gradient(#18435a,#0a2037 42%);overscroll-behavior:contain;max-height:91dvh}
+#gDialog::backdrop{background:#020f259e}
+.gInside{padding:21px clamp(14px,4vw,27px) 25px}
+#gRoute{display:block;font-weight:800;letter-spacing:.075em;color:#97efda}
+#gBand{height:94px;position:relative;display:flex;align-items:flex-end;justify-content:center;gap:7px;margin-block:7px 3px}
+#gBand:before{content:'';position:absolute;inset:auto 20% -2px;background:#06162a9e;border-radius:50%;height:13px}
+#gBand canvas{z-index:1;width:110px}#gBand #gPic{width:90px;transform:scaleX(-1)}
+#gTitle{font-size:1.48rem;color:#ffe59f;font-weight:900;letter-spacing:.045em;text-shadow:0 3px #21182b}
+#gText p{font-size:1rem;color:#ebfcfc;line-height:1.65;margin:10px 0 0;white-space:pre-line}
+#gText .gGold{color:#ffdb89;font-weight:800}
+#gText .gFine,#gWarn{color:#b0d6d9;font-size:.89rem}
+#gOptions,.gStrip{display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap;gap:15px 12px;margin-top:20px}
+#gDialog button{font-size:.96rem;min-height:44px;justify-content:center;padding:7px 15px 10px;line-height:1.25}
+#gDialog .gStrip button{padding-inline:10px;color:#abffe3}
+#gDialog .gGene{width:100%;text-align:left;gap:12px;justify-content:flex-start;margin:14px 0 0}
+.gGene canvas{width:52px}
+.gGene strong{white-space:nowrap;color:#ffe8ac}
+.gGene span{font-size:.88rem;font-weight:600;line-height:1.4;color:#b9f9ef}
+#gWarn:not(:empty){margin-top:17px;color:#ffe599;word-break:break-all;user-select:text}
+#gDialog:is([data-page=help],[data-page=archive]) #gBand{display:none}
+#gDialog:is([data-page=help],[data-page=archive]) h2{margin-top:8px}
+#gDialog[data-page=help] p{text-align:left;font-size:.94rem;line-height:1.5}
+@media(max-width:790px),(pointer:coarse){
+ #gActions kbd,#gTraits{display:none}
+ #gBar,#gControls{gap:8px;padding-inline:8px}
+ #gBar .plaque{font-size:clamp(.78rem,3.4vw,1rem);padding:6px 10px 9px;gap:7px}
+ #gBar #gPlace{gap:4px}
+ #gBag i{margin-right:-3px}
+ #gTicket{display:none}
+ #gAvatar{width:31px}
+ #gBar nav,#gActions{gap:10px}
+ #gActions button{padding:7px 10px 10px;min-height:54px;gap:4px;font-size:1rem}
+ #gPad{gap:9px}
+ #gPad button{width:clamp(42px,11.7vw,60px);height:clamp(39px,5.7dvh,55px)}
+ #gTailIcon{width:26px;height:25px}
+ #gBar nav button{width:39px;height:40px}
+ #gCaption{padding:7px 10px 10px;font-size:clamp(.75rem,3.34vw,1rem);gap:10px}
+}
+@media(max-width:470px){
+ #gek{--deck:clamp(123px,20dvh,179px);--note:62px;--rail:65px}
+ #gAvatar,#gTailIcon{display:none}
+ #gField{align-content:center}
+ #gPad{gap:10px}
+ #gPad button{height:clamp(43px,6.5dvh,61px);width:12.1vw}
+ #gActions button{min-width:18vw;padding-inline:6px;height:clamp(54px,9dvh,79px)}
+ #gActions [data-g=tail]{min-width:22vw}
+ #gLife{letter-spacing:0}
+ #gCaption{max-width:96%;min-height:42px}
+ #gControls{align-self:start;padding-top:12px}
+ #gDialog button{font-size:.9rem;padding-inline:11px}
+}
+@media(max-width:382px){
+ #gBar .plaque{font-size:3.3vw;padding-inline:6px;gap:5px}
+ #gBar nav button{width:9.7vw;height:37px}
+ #gBar #gPlace{padding-inline:6px}
+ #gBar nav{gap:7px}
+ #gPad{gap:8px}
+ #gActions button{font-size:4.05vw}
+ #gOptions{gap:13px 10px}
+ #gDialog button{font-size:.84rem;padding-inline:9px}
+ #gDialog .gGene{gap:8px;padding-inline:10px}
+ .gGene canvas{width:38px}
+}
+@media(max-height:690px) and (max-aspect-ratio:1/1){
+ #gek{--deck:110px;--note:49px;--rail:55px}
+ #gPad button{height:41px}
+ #gControls{padding-top:8px}
+}
+@media(max-height:540px) and (min-aspect-ratio:1/1){
+ #gek{--size:min(calc(100dvh - 64px),calc(100vw - 310px));display:flex;align-items:center;justify-content:center;padding-bottom:48px}
+ #gBar,#gControls{position:absolute;inset:10px max(11px,env(safe-area-inset-right)) auto max(11px,env(safe-area-inset-left));width:auto;z-index:2;justify-self:stretch;display:flex;align-items:flex-start;pointer-events:none;padding:0}
+ #gBar>*,#gControls>*{pointer-events:auto}
+ #gControls{top:auto;bottom:max(16px,env(safe-area-inset-bottom));align-items:center}
+ #gBar .plaque{font-size:.83rem;gap:7px}
+ #gAvatar,#gTraits,#gTicket,#gActions kbd{display:none}
+ #gBag{position:absolute;top:60px;left:0;max-width:26vw}
+ #gBag i{width:11px;height:11px;margin-right:-4px}
+ #gPad{gap:8px}
+ #gPad button{width:39px;height:39px}
+ #gActions{display:grid;gap:12px}
+ #gActions button{padding:5px 12px 8px;font-size:1rem;min-width:105px;min-height:44px}
+ #gTailIcon{width:26px;height:24px}
+ #gCaption{position:absolute;bottom:11px;max-width:55%;font-size:.78rem;padding:5px 9px 7px;gap:9px;min-height:30px}
+ #gBand{display:none}
+ .gInside{padding-block:10px 16px}
+ #gTitle{font-size:1.2rem;margin-top:4px}
+ #gDialog{width:min(510px,90vw)}
+ #gText p{font-size:.9rem;margin-top:6px;line-height:1.4}
+ #gOptions{margin-top:12px}
+ #gDialog button{min-height:39px;font-size:.88rem}
+ #gDialog .gGene{margin-top:9px;min-height:48px}
+ .gGene canvas{width:36px}
+ .gGene span{font-size:.82rem}
+}
+@media (max-width:635px) and (max-height:540px) and (min-aspect-ratio:1/1){
+ #gek{--size:min(calc(100dvh - 76px),calc(100vw - 276px))}
+ #gPad button{width:34px;height:36px}
+ #gBag{padding-inline:5px!important;max-width:128px}
+ #gBar .plaque{font-size:.73rem}
+ #gCaption{font-size:.7rem}
+}
+
+@media(max-aspect-ratio:1/2){
+ #cover{background-size:auto 55%;background-position:62% 48%}
+ #cover:before{background:linear-gradient(#080f25 0,#132b42 21%,transparent 32% 65%,#0b213a 77%,#061728)}
+}
+@media(min-aspect-ratio:1/2) and (max-aspect-ratio:4/5){#cover{background-position:59% 44%}}
+@media(max-height:540px) and (min-aspect-ratio:1/1){
+ #gek{--size:min(calc(100dvh - 64px),calc(100vw - 324px - env(safe-area-inset-left) - env(safe-area-inset-right)))}
+ #gBar,#gControls{width:calc(100% - max(11px,env(safe-area-inset-left)) - max(11px,env(safe-area-inset-right)))}
+ #gPad button{width:42px;height:44px}
+ #gActions [data-g]{min-height:51px}
+}
+@media(max-width:635px) and (max-height:540px) and (min-aspect-ratio:1/1){
+ #gek{--size:min(calc(100dvh - 73px),calc(100vw - 284px))}
+ #gPad button{width:35px;height:38px}
+}
+/* Rain Alley · the active organ, preview and evolution cards */
+#gCast{border:2px solid #5cd8c6;background:linear-gradient(#164e62,#103349);box-shadow:0 0 0 3px #06122b,0 5px #041428,inset 0 -4px #0e203c;color:#b3ffe4}
+#gCast span{display:grid;gap:1px;text-align:left;line-height:1.05}
+#gCharge{font-size:.76em;color:#fff2b0;font-variant-numeric:tabular-nums}
+#gMorph{width:46px;height:39px}
+#gek[data-power=no] #gCast{filter:grayscale(.8);color:#d3e2e2}
+#gek[data-aim=yes] #gCast{box-shadow:0 0 0 3px #ffdc69,0 6px #112234}
+#gek[data-aim=yes] #gCaption{background:#123d4e;box-shadow:0 0 0 3px #71dfd3}
+#gek[data-aim=yes] #gActions button{filter:none}
+#gek[data-aim=yes] #gTailIcon{display:none}
+#gek[data-aim=yes] #gActions [data-g]{padding-inline:8px}
+#gDialog[data-page=draft]{width:min(540px,94vw)}
+#gDialog[data-page=draft] #gBand{display:none}
+#gDialog[data-page=draft] h2{margin-block:6px}
+#gDialog[data-page=draft] .gInside{padding-top:16px}
+#gDialog .gSelect{display:grid;grid-template-columns:83px 1fr;gap:14px;padding:10px 14px;text-align:left;min-height:98px;background:linear-gradient(120deg,#25365d,#10233e);border:1px solid #658eeb;box-shadow:0 4px #080f20,inset 0 -4px #06142c}
+#gDialog .gSelect[data-line=moss]{background:linear-gradient(120deg,#15494a,#102b3f);border-color:#50cb9b}
+#gDialog .gSelect[data-line=wing]{background:linear-gradient(120deg,#653744,#2a2343);border-color:#de7f53}
+#gDialog .gSelect canvas{width:83px;filter:drop-shadow(0 4px #06192ca6)}
+#gDialog .gSelect strong{font-size:1.03rem;display:block;white-space:normal}
+#gDialog .gSelect span span{display:block;font-size:.94rem;line-height:1.4;color:#fafff6}
+#gDialog .gSelect small{font-size:.83rem;display:block;line-height:1.35;margin-top:3px;color:#aeeae8}
+#gDialog .gDeal{min-height:62px;text-align:left;line-height:1.4;padding:9px 16px}
+#gDialog .gDeal[data-deal=bloom]{border:2px solid #f19e7d;background:#4d2e49}
+#gDialog .gDeal:disabled{cursor:auto}
+#gDialog .gDeal strong{min-width:24%;text-align:center}
+@media(max-width:1050px),(pointer:coarse){
+ #gTraits{display:none}
+ #gActions kbd{display:none}
+ #gActions button{font-size:1.02rem;gap:5px;padding-inline:10px}
+}
+@media(max-width:615px) and (min-height:541px),(max-aspect-ratio:4/5) and (max-width:615px){
+ #gek{--deck:clamp(120px,19dvh,169px)}
+ #gActions{display:grid;grid-template-columns:1fr 1.14fr;gap:10px 11px;width:min(45vw,210px)}
+ #gActions button,#gActions [data-g=tail]{min-width:0;width:100%;min-height:45px;height:clamp(46px,6.7dvh,60px);padding:5px 3px 9px;white-space:nowrap}
+ #gActions #gCast{grid-column:1 / -1;padding:4px 10px 7px;gap:9px;min-height:44px}
+ #gCast span{display:flex;align-items:center;gap:10px}
+ #gActions #gMorph{width:42px;height:35px}
+ #gTailIcon{display:none}
+ #gCharge{font-size:.94em}
+ #gPad button{min-height:44px;min-width:44px}
+ #gBar nav button{min-width:42px;min-height:44px}
+ #gCaption{line-height:1.25}
+ #gDialog .gSelect{grid-template-columns:64px 1fr;padding:8px 9px;gap:8px;min-height:87px;margin-top:10px}
+ #gDialog .gSelect canvas{width:63px}
+ #gDialog .gSelect strong{font-size:.97rem}
+ #gDialog .gSelect span span{font-size:.84rem}
+ #gDialog .gSelect small{font-size:.77rem}
+ #gDialog[data-page=draft] .gInside{padding:14px 14px 19px}
+ #gDialog[data-page=draft] #gOptions{margin-top:14px}
+ #gDialog[data-page=draft] #gText p{line-height:1.4;font-size:.84rem;margin-top:6px}
+}
+@media(max-width:359px){
+ #gActions{width:42vw;gap:9px}
+ #gActions button{font-size:.82rem}
+ #gPad{gap:7px}
+ #gBar{gap:6px;padding-inline:5px}
+ #gBar nav button{min-width:37px}
+ #gBag #gTime{font-size:.93em}
+ #gPad button{min-width:42px}
+ #gCaption{font-size:.73rem}
+ :lang(en) #gName{font-size:.87em;white-space:normal}
+}
+@media(max-height:540px) and (min-aspect-ratio:1/1){
+ #gActions #gCast{padding:4px 6px 7px;gap:3px;min-height:46px}
+ #gActions #gMorph{width:39px;height:34px}
+ #gActions [data-g]{min-height:44px;padding-inline:8px}
+ #gDialog[data-page=draft]{width:min(755px,94vw)}
+ #gDialog[data-page=draft] .gInside{padding:8px 13px 15px}
+ #gDialog[data-page=draft] #gText{display:grid;grid-template-columns:repeat(6,1fr);gap:6px 10px}
+ #gDialog[data-page=draft] #gText p{grid-column:1/-1;line-height:1.16;margin:0;font-size:.8rem}
+ #gDialog .gSelect{grid-column:span 2;align-content:start;text-align:center;grid-template-columns:1fr;padding:5px 7px 9px;gap:1px;min-height:106px;margin-top:4px}
+ #gDialog .gSelect:first-of-type:nth-last-of-type(2),#gDialog .gSelect:first-of-type:nth-last-of-type(2)~button{grid-column:span 3}
+ #gDialog .gSelect canvas{margin:auto;width:55px}
+ #gDialog .gSelect strong{font-size:.87rem}
+ #gDialog .gSelect span span,#gDialog .gSelect small{font-size:.74rem;line-height:1.18}
+ #gDialog[data-page=draft] h2{font-size:1rem;margin-block:3px}
+ #gDialog[data-page=draft] #gRoute{display:none}
+ #gDialog[data-page=draft] #gOptions{margin-top:10px}
+ #gDialog .gDeal{min-height:46px;padding-block:6px}
+}
+@media(max-height:650px) and (max-width:390px){
+ #gDialog .gSelect{min-height:72px}
+}
+
+#gDialog .gSwitch{display:flex;justify-content:center;gap:12px;margin:16px 0}
+#gDialog .gSwitch button{min-width:38%;font-size:.9rem;padding:7px 14px 10px;color:#bbdadd}
+#gDialog .gSwitch button[aria-pressed=true]{color:#b5ffe1;background:#12434c;box-shadow:0 0 0 2px #63e6bb,inset 0 -4px #0c303d,0 4px 0 2px #081627}
+@media(max-height:540px) and (min-aspect-ratio:1/1){
+ #gDialog .gSwitch{margin:11px 0}
+ #gDialog .gSwitch button{min-height:38px;font-size:.8rem}
+}

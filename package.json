@@ -1,0 +1,11 @@
+{
+  "name": "evolution-out-of-control",
+  "version": "5.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node tools/united.mjs --all",
+    "start": "node tools/play.mjs",
+    "test": "node --test tests/relay.mjs tests/detours.mjs tests/garden.mjs tests/trail-records.mjs"
+  },
+  "devDependencies": { "sharp": "0.35.6" }
+}

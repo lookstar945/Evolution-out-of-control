@@ -1,0 +1,726 @@
+{
+  "version": 1,
+  "synthAudio": {"entry":"game/sound.js","engine":"Web Audio","author":"Afterglow","description":"Window Seat arrangement and synthesized game cues","reference":"design/audio-events.json","base":{"project":"Game Anything","author":"Game-Anything contributors","license":"MIT","notice":"tools/game-anything-LICENSE.txt"}},
+  "assets": [
+    {
+      "path": "style-bold-comic/display.woff2",
+      "kind": "font",
+      "source": {
+        "kind": "reuse",
+        "url": "https://fontsource.org/fonts/anton/about",
+        "author": "Anton Project Authors",
+        "license": "OFL-1.1",
+        "downloadUrl": "https://cdn.jsdelivr.net/npm/@fontsource/anton@5.3.0/files/anton-latin-400-normal.woff2",
+        "sha256": "d0fa07ff63dd60cbc0e2f58e29c802dca2a5ae0276c999f59c6111ab7bbaec3b",
+        "at": "2026-12-12T04:25:30.365Z"
+      }
+    },
+    {
+      "path": "style-bold-comic/OFL.txt",
+      "kind": "reference",
+      "source": {
+        "kind": "reuse",
+        "url": "https://fontsource.org/fonts/anton/about",
+        "author": "Anton Project Authors",
+        "license": "OFL-1.1",
+        "downloadUrl": "https://cdn.jsdelivr.net/npm/@fontsource/anton@5.3.0/LICENSE",
+        "sha256": "9267baca92b7a7ce9db6dd9e6cc32c9fe3ddf1ac96e421d5f87c5746b9089d6a",
+        "at": "2026-12-12T04:25:30.371Z"
+      }
+    },
+    {
+      "path": "style-bold-comic/contact.ogg",
+      "kind": "audio",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactTin_medium_002.ogg",
+        "sha256": "c1d2c4f9910d4529581ae56a9a9a01454c4619fbb7d6da7616221d8ec58cc0c4",
+        "at": "2026-12-12T04:25:30.378Z"
+      }
+    },
+    {
+      "path": "style-bold-comic/CC0.txt",
+      "kind": "reference",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+        "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+        "at": "2026-12-12T04:25:30.387Z"
+      }
+    },
+    {
+      "path": "style-bold-comic/pilot.png",
+      "kind": "sprite",
+      "size": {
+        "w": 99,
+        "h": 75
+      },
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/space-shooter-remastered",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Space%20Shooter%20Remastered/playerShip1_orange.png",
+        "sha256": "5ce342fc8072668782bb354d8cf275f9f8546604654c8065eee7b5db09eb96dc",
+        "at": "2026-12-12T04:25:30.396Z"
+      }
+    },
+    {
+      "path": "style-bold-comic/red.png",
+      "kind": "sprite",
+      "size": {
+        "w": 103,
+        "h": 84
+      },
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/space-shooter-remastered",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Space%20Shooter%20Remastered/Enemies/enemyRed3.png",
+        "sha256": "6842cd48371c66fea0672f5d7f6c28b9a24ffdf890dd1b4668e84a405c8cf9c6",
+        "at": "2026-12-12T04:25:30.402Z"
+      }
+    },
+    {
+      "path": "style-bold-comic/green.png",
+      "kind": "sprite",
+      "size": {
+        "w": 82,
+        "h": 84
+      },
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/space-shooter-remastered",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Space%20Shooter%20Remastered/Enemies/enemyGreen4.png",
+        "sha256": "7bf0d883d77ee77fc887a90c8047d9989ebbaf9ffbcf2a0020858e45804b0b03",
+        "at": "2026-12-12T04:25:30.411Z"
+      }
+    },
+    {
+      "path": "style-bold-comic/blue.png",
+      "kind": "sprite",
+      "size": {
+        "w": 104,
+        "h": 84
+      },
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/space-shooter-remastered",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Space%20Shooter%20Remastered/Enemies/enemyBlue2.png",
+        "sha256": "9a8f340cfa93a183025c5a1f6464f80bb09dea2505d30873b04143fab919dbc9",
+        "at": "2026-12-12T04:25:30.419Z"
+      }
+    },
+    {
+      "path": "style-bold-comic/meteor.png",
+      "kind": "sprite",
+      "size": {
+        "w": 101,
+        "h": 84
+      },
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/space-shooter-remastered",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Space%20Shooter%20Remastered/Meteors/meteorBrown_big1.png",
+        "sha256": "9ca103623ae123cb4ebcdcc218325c7d70e8fc5ecb5d3377dc43a00800a316e8",
+        "at": "2026-12-12T04:25:30.429Z"
+      }
+    },
+    {
+      "path": "style-bold-comic/art-cc0.txt",
+      "kind": "reference",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/space-shooter-remastered",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/CC0-1.0.txt",
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "at": "2026-12-12T04:25:30.440Z"
+      }
+    },
+    {
+      "path": "gen/keyart.png",
+      "kind": "background",
+      "size": {
+        "w": 1586,
+        "h": 992
+      },
+      "anchor": true,
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nOne full-bleed cinematic illustration, landscape 3:2. The hero and the game's main action in the foreground, in the key light; the world of the game behind them in clear depth layers: foreground framing, mid-ground action, background landmark. Strong value structure: the focal point has the highest contrast in the frame; the background recedes in atmosphere. Keep the upper third calm enough for a title to sit on it later; draw no title.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nScene: Wide landscape 16:10 single full-bleed pixel art game key visual with rich environmental storytelling. In the upper right half an enormous beautifully expressive sleeping orange striped tabby curled up on moss, eyelids closed, one ear twitching. Its ONE very long thick orange striped fluffy tail extends horizontally LEFT like a footbridge across a dark teal water gap to another broken tiled kitchen counter on the left. In the lower left foreground the tiny heroic yellow snail with a big turquoise spiral shell, two expressive eyes on raised stalks and goofy little spring legs lands on a silver soda tin lid with two bright sound ripples and flying droplets. It is looking up in awe at the cat. A pale mint vintage mechanical cash register with ivory round keys stands in the upper left. Torn receipt rolls, dented food cans, tiny glowing mint plants, wet tile and dangling vines frame the scene. Gentle whimsical humor and colossal scale. No readable signs or lettering. Show both bridges ends, the tin lid, cat ears and full snail clearly in frame. One cat, one snail.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:26:14.694Z"
+      }
+    },
+    {
+      "path": "gen/flood.png",
+      "kind": "background",
+      "size": {
+        "w": 1536,
+        "h": 1024
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nOne full-bleed environment painting with no characters. Leave the play zone (the centre and lower half) readable: lower detail and calmer values there, so sprites and controls on top stay legible. Depth in at least three layers (near framing elements at the edges, mid-ground, far background) and visible atmosphere between them. Camera and horizon exactly as the bible says, so sprites drawn for this game stand on its ground.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nScene: Wide tiled play area for an overhead pixel adventure. Background plate ONLY. A dark quiet blue teal flooded corner store at night. In the middle 75% there is ONLY placid open deep midnight blue water with a few tiny rain ripples and glints, VERY CLEAN and dark negative space to add the play area later. No islands or objects in center. At the extreme edges are shattered corner-store tile counter corners, overgrown shelves with rusty food cans, a pool of light from a single shaded brass worklamp on the far upper left, broken ivy-covered pipes. Bright tiny turquoise bioluminescent mint sprouts at outer corners, wet moss, subtle luminous dust. Playfield seen from above no horizon. Do not draw any creatures here, no cat, no snail, no bridge, no fruits, no lettering of any kind, no interface.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:31:49.977Z"
+      }
+    },
+    {
+      "path": "gen/cast/sleep.png",
+      "kind": "sprite",
+      "size": {
+        "w": 496,
+        "h": 456
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 full-body figures in 2 rows of 3, read left to right, top to bottom, in the order listed. No visible cells or grid. The same person keeps the same face, build, hair, costume and colours in every pose. Every figure is fully visible from head to feet, at the same model scale, feet on a common baseline in each row, about 60% of the row height. Distinct silhouettes and readable faces at small size; the pose alone should tell the emotion. At least 50 px of background between neighbouring figures and around the sheet edge. Props stay tight to the body inside the figure's own space.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: One enormous round orange tabby cat sleeping curled snugly like a bun, both cream front paws under cheeks, face toward the viewer, ears up, full body WITHOUT any visible tail (the tail is a separate sprite), no motion marks.\nRow 1, 2: Same orange tabby cat lifting its head, eyes sleepy and one paw outstretched, ears alert, no visible tail.\nRow 1, 3: Charming small bright yellow snail, turquoise spiral shell, two huge eyes on stalks, tiny smile, profile facing right, no ground underfoot.\nRow 2, 1: Same yellow snail facing right with two chunky golden metal spring legs underneath in leaping pose.\nRow 2, 2: Same yellow snail facing right with several violet octopus suction cups underneath the foot.\nRow 2, 3: One mechanical mint and gold cash register with rows of ivory round keys, side crank and receipt paper, full view.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:31:50.406Z"
+      }
+    },
+    {
+      "path": "gen/cast/yawn.png",
+      "kind": "sprite",
+      "size": {
+        "w": 480,
+        "h": 460
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 full-body figures in 2 rows of 3, read left to right, top to bottom, in the order listed. No visible cells or grid. The same person keeps the same face, build, hair, costume and colours in every pose. Every figure is fully visible from head to feet, at the same model scale, feet on a common baseline in each row, about 60% of the row height. Distinct silhouettes and readable faces at small size; the pose alone should tell the emotion. At least 50 px of background between neighbouring figures and around the sheet edge. Props stay tight to the body inside the figure's own space.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: One enormous round orange tabby cat sleeping curled snugly like a bun, both cream front paws under cheeks, face toward the viewer, ears up, full body WITHOUT any visible tail (the tail is a separate sprite), no motion marks.\nRow 1, 2: Same orange tabby cat lifting its head, eyes sleepy and one paw outstretched, ears alert, no visible tail.\nRow 1, 3: Charming small bright yellow snail, turquoise spiral shell, two huge eyes on stalks, tiny smile, profile facing right, no ground underfoot.\nRow 2, 1: Same yellow snail facing right with two chunky golden metal spring legs underneath in leaping pose.\nRow 2, 2: Same yellow snail facing right with several violet octopus suction cups underneath the foot.\nRow 2, 3: One mechanical mint and gold cash register with rows of ivory round keys, side crank and receipt paper, full view.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:31:50.406Z"
+      }
+    },
+    {
+      "path": "gen/cast/nest.png",
+      "kind": "sprite",
+      "size": {
+        "w": 424,
+        "h": 452
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 full-body figures in 2 rows of 3, read left to right, top to bottom, in the order listed. No visible cells or grid. The same person keeps the same face, build, hair, costume and colours in every pose. Every figure is fully visible from head to feet, at the same model scale, feet on a common baseline in each row, about 60% of the row height. Distinct silhouettes and readable faces at small size; the pose alone should tell the emotion. At least 50 px of background between neighbouring figures and around the sheet edge. Props stay tight to the body inside the figure's own space.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: One enormous round orange tabby cat sleeping curled snugly like a bun, both cream front paws under cheeks, face toward the viewer, ears up, full body WITHOUT any visible tail (the tail is a separate sprite), no motion marks.\nRow 1, 2: Same orange tabby cat lifting its head, eyes sleepy and one paw outstretched, ears alert, no visible tail.\nRow 1, 3: Charming small bright yellow snail, turquoise spiral shell, two huge eyes on stalks, tiny smile, profile facing right, no ground underfoot.\nRow 2, 1: Same yellow snail facing right with two chunky golden metal spring legs underneath in leaping pose.\nRow 2, 2: Same yellow snail facing right with several violet octopus suction cups underneath the foot.\nRow 2, 3: One mechanical mint and gold cash register with rows of ivory round keys, side crank and receipt paper, full view.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:31:50.406Z"
+      }
+    },
+    {
+      "path": "gen/cast/hop.png",
+      "kind": "sprite",
+      "size": {
+        "w": 440,
+        "h": 460
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 full-body figures in 2 rows of 3, read left to right, top to bottom, in the order listed. No visible cells or grid. The same person keeps the same face, build, hair, costume and colours in every pose. Every figure is fully visible from head to feet, at the same model scale, feet on a common baseline in each row, about 60% of the row height. Distinct silhouettes and readable faces at small size; the pose alone should tell the emotion. At least 50 px of background between neighbouring figures and around the sheet edge. Props stay tight to the body inside the figure's own space.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: One enormous round orange tabby cat sleeping curled snugly like a bun, both cream front paws under cheeks, face toward the viewer, ears up, full body WITHOUT any visible tail (the tail is a separate sprite), no motion marks.\nRow 1, 2: Same orange tabby cat lifting its head, eyes sleepy and one paw outstretched, ears alert, no visible tail.\nRow 1, 3: Charming small bright yellow snail, turquoise spiral shell, two huge eyes on stalks, tiny smile, profile facing right, no ground underfoot.\nRow 2, 1: Same yellow snail facing right with two chunky golden metal spring legs underneath in leaping pose.\nRow 2, 2: Same yellow snail facing right with several violet octopus suction cups underneath the foot.\nRow 2, 3: One mechanical mint and gold cash register with rows of ivory round keys, side crank and receipt paper, full view.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:31:50.406Z"
+      }
+    },
+    {
+      "path": "gen/cast/stick.png",
+      "kind": "sprite",
+      "size": {
+        "w": 444,
+        "h": 460
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 full-body figures in 2 rows of 3, read left to right, top to bottom, in the order listed. No visible cells or grid. The same person keeps the same face, build, hair, costume and colours in every pose. Every figure is fully visible from head to feet, at the same model scale, feet on a common baseline in each row, about 60% of the row height. Distinct silhouettes and readable faces at small size; the pose alone should tell the emotion. At least 50 px of background between neighbouring figures and around the sheet edge. Props stay tight to the body inside the figure's own space.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: One enormous round orange tabby cat sleeping curled snugly like a bun, both cream front paws under cheeks, face toward the viewer, ears up, full body WITHOUT any visible tail (the tail is a separate sprite), no motion marks.\nRow 1, 2: Same orange tabby cat lifting its head, eyes sleepy and one paw outstretched, ears alert, no visible tail.\nRow 1, 3: Charming small bright yellow snail, turquoise spiral shell, two huge eyes on stalks, tiny smile, profile facing right, no ground underfoot.\nRow 2, 1: Same yellow snail facing right with two chunky golden metal spring legs underneath in leaping pose.\nRow 2, 2: Same yellow snail facing right with several violet octopus suction cups underneath the foot.\nRow 2, 3: One mechanical mint and gold cash register with rows of ivory round keys, side crank and receipt paper, full view.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:31:50.406Z"
+      }
+    },
+    {
+      "path": "gen/cast/till.png",
+      "kind": "sprite",
+      "size": {
+        "w": 492,
+        "h": 460
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 full-body figures in 2 rows of 3, read left to right, top to bottom, in the order listed. No visible cells or grid. The same person keeps the same face, build, hair, costume and colours in every pose. Every figure is fully visible from head to feet, at the same model scale, feet on a common baseline in each row, about 60% of the row height. Distinct silhouettes and readable faces at small size; the pose alone should tell the emotion. At least 50 px of background between neighbouring figures and around the sheet edge. Props stay tight to the body inside the figure's own space.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: One enormous round orange tabby cat sleeping curled snugly like a bun, both cream front paws under cheeks, face toward the viewer, ears up, full body WITHOUT any visible tail (the tail is a separate sprite), no motion marks.\nRow 1, 2: Same orange tabby cat lifting its head, eyes sleepy and one paw outstretched, ears alert, no visible tail.\nRow 1, 3: Charming small bright yellow snail, turquoise spiral shell, two huge eyes on stalks, tiny smile, profile facing right, no ground underfoot.\nRow 2, 1: Same yellow snail facing right with two chunky golden metal spring legs underneath in leaping pose.\nRow 2, 2: Same yellow snail facing right with several violet octopus suction cups underneath the foot.\nRow 2, 3: One mechanical mint and gold cash register with rows of ivory round keys, side crank and receipt paper, full view.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:31:50.406Z"
+      }
+    },
+    {
+      "path": "gen/props/tin.png",
+      "kind": "sprite",
+      "size": {
+        "w": 432,
+        "h": 348
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 separate objects in 2 rows of 3, in the order listed. No visible cells or grid. Same camera angle and light as the backdrop, so each object can stand in the scene; each rests on a flat contact edge at its bottom. Relative sizes stated in the list are kept: a cup is smaller than a chair. Material is visible: grain, weave, wear, rust, glaze, whatever each thing is made of. At least 50 px of background between objects and around the sheet edge.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: A single fat cylindrical red sardine tin seen from above, silver pull tab and two concentric circles embossed in its shining lid, tiny faded unlettered fish emblem, moss below.\nRow 1, 2: Spring fruit: a single vermilion pink round berry with one bright yellow coil spring curling out the top and small mint leaf, luminous.\nRow 1, 3: Suction fruit: a single ripe violet glossy fruit with a cluster of three lilac plunger suction cups and mint leaf at the top, luminous.\nRow 2, 1: Cluster of gorgeous bioluminescent cyan mint flowers on mossy rocks, deep green fronds.\nRow 2, 2: Old cracked rusted yellow-orange tin lamp arching over a tiny abandoned till counter, a few ivy and mint vines.\nRow 2, 3: Small abandoned store doorway with a raised rusted roll-up shutter, open arch of soft bright amber light and green vines crawling up its edges.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:32:58.379Z"
+      }
+    },
+    {
+      "path": "gen/props/berry.png",
+      "kind": "sprite",
+      "size": {
+        "w": 348,
+        "h": 388
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 separate objects in 2 rows of 3, in the order listed. No visible cells or grid. Same camera angle and light as the backdrop, so each object can stand in the scene; each rests on a flat contact edge at its bottom. Relative sizes stated in the list are kept: a cup is smaller than a chair. Material is visible: grain, weave, wear, rust, glaze, whatever each thing is made of. At least 50 px of background between objects and around the sheet edge.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: A single fat cylindrical red sardine tin seen from above, silver pull tab and two concentric circles embossed in its shining lid, tiny faded unlettered fish emblem, moss below.\nRow 1, 2: Spring fruit: a single vermilion pink round berry with one bright yellow coil spring curling out the top and small mint leaf, luminous.\nRow 1, 3: Suction fruit: a single ripe violet glossy fruit with a cluster of three lilac plunger suction cups and mint leaf at the top, luminous.\nRow 2, 1: Cluster of gorgeous bioluminescent cyan mint flowers on mossy rocks, deep green fronds.\nRow 2, 2: Old cracked rusted yellow-orange tin lamp arching over a tiny abandoned till counter, a few ivy and mint vines.\nRow 2, 3: Small abandoned store doorway with a raised rusted roll-up shutter, open arch of soft bright amber light and green vines crawling up its edges.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:32:58.379Z"
+      }
+    },
+    {
+      "path": "gen/props/cup.png",
+      "kind": "sprite",
+      "size": {
+        "w": 340,
+        "h": 404
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 separate objects in 2 rows of 3, in the order listed. No visible cells or grid. Same camera angle and light as the backdrop, so each object can stand in the scene; each rests on a flat contact edge at its bottom. Relative sizes stated in the list are kept: a cup is smaller than a chair. Material is visible: grain, weave, wear, rust, glaze, whatever each thing is made of. At least 50 px of background between objects and around the sheet edge.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: A single fat cylindrical red sardine tin seen from above, silver pull tab and two concentric circles embossed in its shining lid, tiny faded unlettered fish emblem, moss below.\nRow 1, 2: Spring fruit: a single vermilion pink round berry with one bright yellow coil spring curling out the top and small mint leaf, luminous.\nRow 1, 3: Suction fruit: a single ripe violet glossy fruit with a cluster of three lilac plunger suction cups and mint leaf at the top, luminous.\nRow 2, 1: Cluster of gorgeous bioluminescent cyan mint flowers on mossy rocks, deep green fronds.\nRow 2, 2: Old cracked rusted yellow-orange tin lamp arching over a tiny abandoned till counter, a few ivy and mint vines.\nRow 2, 3: Small abandoned store doorway with a raised rusted roll-up shutter, open arch of soft bright amber light and green vines crawling up its edges.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:32:58.379Z"
+      }
+    },
+    {
+      "path": "gen/props/mint.png",
+      "kind": "sprite",
+      "size": {
+        "w": 452,
+        "h": 432
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 separate objects in 2 rows of 3, in the order listed. No visible cells or grid. Same camera angle and light as the backdrop, so each object can stand in the scene; each rests on a flat contact edge at its bottom. Relative sizes stated in the list are kept: a cup is smaller than a chair. Material is visible: grain, weave, wear, rust, glaze, whatever each thing is made of. At least 50 px of background between objects and around the sheet edge.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: A single fat cylindrical red sardine tin seen from above, silver pull tab and two concentric circles embossed in its shining lid, tiny faded unlettered fish emblem, moss below.\nRow 1, 2: Spring fruit: a single vermilion pink round berry with one bright yellow coil spring curling out the top and small mint leaf, luminous.\nRow 1, 3: Suction fruit: a single ripe violet glossy fruit with a cluster of three lilac plunger suction cups and mint leaf at the top, luminous.\nRow 2, 1: Cluster of gorgeous bioluminescent cyan mint flowers on mossy rocks, deep green fronds.\nRow 2, 2: Old cracked rusted yellow-orange tin lamp arching over a tiny abandoned till counter, a few ivy and mint vines.\nRow 2, 3: Small abandoned store doorway with a raised rusted roll-up shutter, open arch of soft bright amber light and green vines crawling up its edges.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:32:58.379Z"
+      }
+    },
+    {
+      "path": "gen/props/shop.png",
+      "kind": "sprite",
+      "size": {
+        "w": 408,
+        "h": 492
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 separate objects in 2 rows of 3, in the order listed. No visible cells or grid. Same camera angle and light as the backdrop, so each object can stand in the scene; each rests on a flat contact edge at its bottom. Relative sizes stated in the list are kept: a cup is smaller than a chair. Material is visible: grain, weave, wear, rust, glaze, whatever each thing is made of. At least 50 px of background between objects and around the sheet edge.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: A single fat cylindrical red sardine tin seen from above, silver pull tab and two concentric circles embossed in its shining lid, tiny faded unlettered fish emblem, moss below.\nRow 1, 2: Spring fruit: a single vermilion pink round berry with one bright yellow coil spring curling out the top and small mint leaf, luminous.\nRow 1, 3: Suction fruit: a single ripe violet glossy fruit with a cluster of three lilac plunger suction cups and mint leaf at the top, luminous.\nRow 2, 1: Cluster of gorgeous bioluminescent cyan mint flowers on mossy rocks, deep green fronds.\nRow 2, 2: Old cracked rusted yellow-orange tin lamp arching over a tiny abandoned till counter, a few ivy and mint vines.\nRow 2, 3: Small abandoned store doorway with a raised rusted roll-up shutter, open arch of soft bright amber light and green vines crawling up its edges.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:32:58.379Z"
+      }
+    },
+    {
+      "path": "gen/props/gate.png",
+      "kind": "sprite",
+      "size": {
+        "w": 492,
+        "h": 476
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Art for the original browser game 橘子，翻个身！, about A tiny mutant snail can change the bridge by waking up a colossal orange tabby asleep in a ruined corner store.. No text, letters, numbers, logos, signatures or watermarks anywhere, including on signs, books, screens and clothing. Do not imitate any named studio, film, game or artist.\n\nCanvas: 1536×1024 or larger, landscape.\n\nExactly 6 separate objects in 2 rows of 3, in the order listed. No visible cells or grid. Same camera angle and light as the backdrop, so each object can stand in the scene; each rests on a flat contact edge at its bottom. Relative sizes stated in the list are kept: a cup is smaller than a chair. Material is visible: grain, weave, wear, rust, glaze, whatever each thing is made of. At least 50 px of background between objects and around the sheet edge.\n\nBackground: flat solid pure RGB(255,0,255) #FF00FF in every background pixel, including gaps and enclosed spaces. No gradient, grain, ground, cast shadow, horizon, frame, panel or grid line on the background. No magenta or pink anywhere on the subjects. If the tool supports real alpha transparency, use a transparent background instead of magenta, never a drawn checkerboard.\n\nStyle, strict and original: Hand-placed chunky 16-bit pixel art in crisp low-resolution pixel clusters. Stage it like a sumptuous hand-authored retro adventure game with modern lighting, visible individual square pixels and hand-dithered colour ramps.. Endearingly weird round creatures, a tiny lemon-yellow two-eyed snail with a jewel turquoise spiral shell and a huge round ginger tabby with cream cheeks and fat striped tail. Read the silhouette at a glance. Broken square islands with crisp bevels.. Line: Midnight mulberry single-pixel outlines, thickening in occlusion and broken with bright pixel clusters on lit edges.. Shading: Four flat steps per material with sparse checker clusters, high contrast focal characters, subtle luminous halo around glowing plants.. Texture: Chipped enamel cash register edges, little verdigris rivets, pinprick glints on shallow black puddles, lush living moss, fern fronds, sprouting mint and star-shaped flowers in glowing cyan..\nLight: Warm apricot light from a damaged till lamp at upper left, late during a rainy blue hour.; Aqua rim from luminous plants below on shadowed edges of fur, slime and tin..\nPalette, use only these hues with their light and dark ramps: ink #201736, water #113451, jade #287B76, glow #60FFDE, shell #06BCD3, apricot #FF923C, cream #FFF2B7, fruit #FE5679, iris #7865C2.\nCamera: High overhead three-quarter game view, orthographic, facing the straight front of the counter, no visible horizon. Edges of tiles run horizontally and vertically in screen space.. Detail: Concentrate the most lovingly observed pixel clusters on the creatures and framing props. Dark calm water gaps separate clear playable surfaces, light pools reveal where to go..\nNever: type or lettering, UI, HUD, borders, labels or watermark; generic interface concept sheet, isometric diamond grid; 3D render, vector shapes, airbrushed paintings, blurry pixel edges; gore, violence, people, frightening imagery.\n\nRow 1, 1: A single fat cylindrical red sardine tin seen from above, silver pull tab and two concentric circles embossed in its shining lid, tiny faded unlettered fish emblem, moss below.\nRow 1, 2: Spring fruit: a single vermilion pink round berry with one bright yellow coil spring curling out the top and small mint leaf, luminous.\nRow 1, 3: Suction fruit: a single ripe violet glossy fruit with a cluster of three lilac plunger suction cups and mint leaf at the top, luminous.\nRow 2, 1: Cluster of gorgeous bioluminescent cyan mint flowers on mossy rocks, deep green fronds.\nRow 2, 2: Old cracked rusted yellow-orange tin lamp arching over a tiny abandoned till counter, a few ivy and mint vines.\nRow 2, 3: Small abandoned store doorway with a raised rusted roll-up shutter, open arch of soft bright amber light and green vines crawling up its edges.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:32:58.379Z"
+      }
+    },
+    {
+      "path": "gen/snail/plain.png",
+      "kind": "sprite",
+      "size": {
+        "w": 476,
+        "h": 424
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Create a video game player character production sprite sheet on transparent background. Use the referenced image only for the exact appearance and colors of the small snail mascot. Extract and redraw it perfectly as three separate standalone cutout pixel art sprites with NO scenery, NO ground, no platform, no water, no glow, no stand, no cat, no backgrounds, no plants, no motion lines, no shadows and no typography. Everything outside the 3 snail silhouettes must be entirely transparent. Very wide 3:1 aspect, one row of three, 3 equal width columns, perfectly isolated with empty space between. Center the snails horizontally on the 1/6, 3/6 and 5/6 positions. All are the same cute tiny bright golden-yellow snail facing right, big bright turquoise spiral shell, exactly two cream googly eyes on two yellow raised stalks, little open happy smile, dark indigo thick outlines, hand-pixelled 16-bit game sprite with clearly visible square pixel steps. Each character's entire silhouette visible and centered. Left third: original plain snail with flat yellow slug foot, NO legs. Middle third: same snail with two chunky coiled metal golden spring legs underneath the yellow foot. Right third: same snail with tiny violet octopus-style suction cup feet underneath the yellow foot. Draw ONLY those three characters and absolutely nothing underneath them, floating in empty transparent space.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:34:46.610Z"
+      }
+    },
+    {
+      "path": "gen/snail/spring.png",
+      "kind": "sprite",
+      "size": {
+        "w": 480,
+        "h": 512
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Create a video game player character production sprite sheet on transparent background. Use the referenced image only for the exact appearance and colors of the small snail mascot. Extract and redraw it perfectly as three separate standalone cutout pixel art sprites with NO scenery, NO ground, no platform, no water, no glow, no stand, no cat, no backgrounds, no plants, no motion lines, no shadows and no typography. Everything outside the 3 snail silhouettes must be entirely transparent. Very wide 3:1 aspect, one row of three, 3 equal width columns, perfectly isolated with empty space between. Center the snails horizontally on the 1/6, 3/6 and 5/6 positions. All are the same cute tiny bright golden-yellow snail facing right, big bright turquoise spiral shell, exactly two cream googly eyes on two yellow raised stalks, little open happy smile, dark indigo thick outlines, hand-pixelled 16-bit game sprite with clearly visible square pixel steps. Each character's entire silhouette visible and centered. Left third: original plain snail with flat yellow slug foot, NO legs. Middle third: same snail with two chunky coiled metal golden spring legs underneath the yellow foot. Right third: same snail with tiny violet octopus-style suction cup feet underneath the yellow foot. Draw ONLY those three characters and absolutely nothing underneath them, floating in empty transparent space.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:34:46.610Z"
+      }
+    },
+    {
+      "path": "gen/snail/cup.png",
+      "kind": "sprite",
+      "size": {
+        "w": 476,
+        "h": 480
+      },
+      "derivedFrom": "gen/keyart.png",
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Create a video game player character production sprite sheet on transparent background. Use the referenced image only for the exact appearance and colors of the small snail mascot. Extract and redraw it perfectly as three separate standalone cutout pixel art sprites with NO scenery, NO ground, no platform, no water, no glow, no stand, no cat, no backgrounds, no plants, no motion lines, no shadows and no typography. Everything outside the 3 snail silhouettes must be entirely transparent. Very wide 3:1 aspect, one row of three, 3 equal width columns, perfectly isolated with empty space between. Center the snails horizontally on the 1/6, 3/6 and 5/6 positions. All are the same cute tiny bright golden-yellow snail facing right, big bright turquoise spiral shell, exactly two cream googly eyes on two yellow raised stalks, little open happy smile, dark indigo thick outlines, hand-pixelled 16-bit game sprite with clearly visible square pixel steps. Each character's entire silhouette visible and centered. Left third: original plain snail with flat yellow slug foot, NO legs. Middle third: same snail with two chunky coiled metal golden spring legs underneath the yellow foot. Right third: same snail with tiny violet octopus-style suction cup feet underneath the yellow foot. Draw ONLY those three characters and absolutely nothing underneath them, floating in empty transparent space.",
+        "license": "image_gen terms",
+        "at": "2026-12-12T04:34:46.610Z"
+      }
+    },
+    {
+      "path": "gen/districts.png",
+      "kind": "background",
+      "size": {
+        "w": 1536,
+        "h": 1024
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Original game environment texture atlas, very high quality, exactly FOUR independent pixel-art adventure BACKGROUNDS edge-to-edge with no margins. A 2 x 2 layout of equal rectangles. Canvas landscape aspect ratio 3:2, each quadrant also a wide 3:2 scene, outer edges all bleed. Clear hard seams exactly at the vertical and horizontal midlines. No border or separator, no typography, NO UI, NO panels, NO people, NO creatures, NO logos! This is a spritesheet of 4 distinctly different game AREAS for a cute original apocalyptic miniature snail game set in a flooded overgrown city. View each room from high above with some front faces, orthographic top-down, no horizon. Premium retro pixel art with hand-placed square pixel clusters, dark mulberry outlines, rich 4-tone shading, stippled intricate ferns, moss, cinematic dappled lighting, little sparks. Each scene surrounds its own mostly empty dark expanse, no islands in the exact middle. Frame each environment on its LEFT and RIGHT 20% AND top edge with beautiful detailed illuminated props, preserve 60% negative space in the center of each. Saturated glowing botanical magic. No streaks, no line grids or steps on the water.\nTOP LEFT scene: abandoned luxurious glasshouse water garden at a rainy blue dawn. Emerald ferns, giant coral-red bell flowers, glowing fireflies and water lilies among shattered Tiffany greenhouse glass, golden rays from upper left. Center is empty deep teal water. \nTOP RIGHT scene: frozen vending machine service tunnels, frost hanging from bulky steel doors and pipes, luminous aqua ice mushrooms, deep arctic sapphire blue with tiny fiery orange indicator lamps. Center empty dark frosted blue pool. \nBOTTOM LEFT scene: hidden subterranean violet cavern in abandoned subway. Enormous singing hot pink crystals, curl of roots, a partly buried rusted subway car in the left edge, vines of pixel purple wisteria, bright magenta glints, dusty sparkles. Dark mulberry deep pool at the center.\nBOTTOM RIGHT scene: rusty radio tower district at dusk, high rooftop, black silhouetted antenna steelwork and pink flaming sunset light hitting rusty industrial gables, amber rotating radio beacon on the far right, hanging fairy lights, abandoned rooftops, warm gold glints in dark aubergine center.\nKeep scenes distinct, ALL rendered like sumptuous detailed 16-bit pixel art for the same game, preserve the four quiet dark central areas surrounded by magic.",
+        "sha256": "03bf54fa44e8165870a48539be026b734ca04b0026c99528ba053733df0ca2c9",
+        "at": "2026-12-12T06:06:32.349Z"
+      }
+    },
+    {
+      "path": "gen/expedition.png",
+      "kind": "sprite",
+      "size": {
+        "w": 1448,
+        "h": 1086
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Make a sprite atlas production PNG cutout with a fully TRANSPARENT background for an original cute post-apocalyptic 16-bit pixel art game. Use the reference only to match its snail's silhouette, palette, face and pixel illustration style. Wide LANDSCAPE 4:3 image, exactly 4 columns by 3 rows, exactly TWELVE different sprites. One item alone CENTERED in each equal-sized invisible square, 12% empty space all around each item. Strict even grid, empty gutters. Every item equally large and whole. NO writing, frames, grid lines, numbers, shadows on the ground, bases, scenery, backgrounds, marks, overlays or glow outside silhouettes. Colorful high quality crisp chunky pixel clusters with dark mulberry outlines, clearly tiered shading, warm upper left shine, tiny glints, readable silhouettes at 40 pixels. \nTOP row isolated snail forms, all smiling facing RIGHT, same mascot as reference with two large eyes, yellow, jewel turquoise shell:\nCell 1 the reference snail with a pair of gigantic translucent mint dragonfly WINGS pointing upward, keep its spiral shell visible.\nCell 2 the reference snail in an oversized pink spiky quartz helmet on its shell, single small pink rhino-like crystal horn on its forehead.\nCell 3 same little golden yellow animal with NO shell, just the naked adorable tiny golden banana slug's body and its eyes.\nCell 4 the reference snail sprouting a giant orange blooming daisy with glowing yellow center on top of its turquoise shell.\nMIDDLE row four separate objects:\n1 turquoise spiral snail shell alone with empty purple opening, no animal.\n2 one tiny yellow glowing firefly beetle with cream wings and cute face.\n3 an enormous exotic branching luminous coral-red pixel flower with open yellow throat, round thick petals and jade leaves.\n4 a chunky small metal industrial turquoise and yellow desk fan facing viewer, three cream fan blades in a teal case with rusty rivets.\nBOTTOM row four separate objects:\n1 cute round green tree frog with a red scarf in three-quarter view.\n2 cute orange hermit crab with a rusty tin can on its back as a home.\n3 raspberry-magenta glowing crystal cluster with little cyan flecks.\n4 a whimsical brass and teal radio beacon with bright orange dome and red and cream striped antenna.\nKeep the canvas behind all twelve sprites 100% transparent. Exactly 4 cells in each of 3 level horizontal rows, centered, no captions.",
+        "sha256": "ef69dc874d5a5cede15379b30b8bf901531853008d83e1e7a0dc2e05be3f203e",
+        "at": "2026-12-12T06:06:32.366Z"
+      },
+      "derivedFrom": "gen/snail/plain.png"
+    },
+    {
+      "path": "gen/guardians.png",
+      "kind": "sprite",
+      "size": {
+        "w": 1254,
+        "h": 1254
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Create one square TRANSPARENT PNG video game 2 by 2 sprite atlas. Original premium handcrafted Japanese 16-bit adventure pixel art, very cute, slightly weird, no gore. Exactly FOUR fully separated individual giant animal sprites on TRANSPARENT background, no writing, no letters, no typography, no panels, no white, no tile texture, no shadow on ground, no watermark. Each silhouette centered in its own exactly equal quadrant with a 7 percent safety padding to boundaries. No stray particles. In each quadrant fit the full body in a compact wide horizontal silhouette, front three-quarter view from a little above. Chunky clusters of hard-edged distinct square pixels, strong very dark ink navy chunky outline, nuanced clusters of stepped pixel highlights, 4 or 5 tones per hue, bright saturated character colors, warm sunset rim light against the deep navy shadows. Coherent chubby charming shapes. Intended to be readable downscaled to 150 pixels, bold oversized faces. Top LEFT: a crouching chubby bright jade tree frog, big bulbous amber eyes with glints, coral cheek dots, yellow cream tummy, wearing a fluttering cherry red knitted scarf and two small lily leaves, little happy open mouth. Top RIGHT: an enormous very sleepy cinnamon-colored CAPYBARA floating belly down, sleeping eyes, flat square snout, round ears, a fresh orange tangerine on its head, a few mint green lily leaves and pink lotus flowers growing across its back. Bottom LEFT: one cute midnight cobalt-indigo raven with exactly TWO heads about equal size on ONE rotund body, two gold beaks, bright turquoise twinkling eyes, dark blue wings slightly spread at sides, tiny feet, carrying a shiny golden key on a red string. Bottom RIGHT: a sweet smiling moss-green giant tortoise with a tiny overgrown village riding on its broad shell, one or two tiny terracotta-roof houses, golden lit windows, a little windmill, a couple glowing plants, stubby feet and green head turned towards the left. Keep sprites separate, no labels, no scenery around them. There must be unbroken transparent corridors of padding at x=50% and y=50%.",
+        "sha256": "00c0f3c88ab9132cd7eac0fdfc5f53921495c84e3bddef8a0bc32e45a42cdb15",
+        "at": "2026-12-12T09:07:37.176Z"
+      }
+    },
+    {
+      "path": "gen/symbiotes.png",
+      "kind": "sprite",
+      "size": {
+        "w": 1448,
+        "h": 1086
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Create the original snail's twelve evolution sprites as ONE transparent game art atlas. Use the supplied original snail as the exact visual model for its smiling face, two huge eye stalks, yellow foot, dark wine-purple pixel outline, vivid colors and jewel turquoise coil shell. Landscape 4:3 format. An evenly spaced, perfectly aligned grid of 4 columns by 3 rows, exactly 12 isolated sprites. Each one centered in its own invisible square cell, fully contained, 12 percent empty transparent padding all around each item. Uniform scale, all facing RIGHT. Nothing between sprites, no frames, no ground shadow, no text, no writing, no numbers. Polished whimsical cute 16 bit pixel art; deliberate crisp chunky pixel highlight clusters, readable silhouettes at 44px. Each cell is a different variation of the SAME snail. \nTOP ROW from left to right:\n1 sunny snail with a green frog hood and its long curled pink tongue and a RED scarf.\n2 sunny snail with a plump BROWN capybara shell, an orange fruit on top and a round blue lifesaver.\n3 mysterious indigo raven snail with dark purple feathered shell, two tiny black crow heads perched upon its back and a brass key charm.\n4 sturdy snail with mossy green tortoise shell with a single cozy cottage and fern shoots on the shell.\nSECOND ROW from left to right:\n1 orange tabby kitten snail with triangular cat ears, striped tangerine shell and curly striped tail.\n2 frog hooded snail with an enormous steel spring underneath and a curled pink tongue, excited jumping pose.\n3 amphibious island snail. The shell is a TINY TOWN with two colorful little houses and saplings floating on a grassy island with little turquoise waves.\n4 dark purple crow snail with dramatic large outspread iridescent blue feathered wings and a little black bird on its shell.\nTHIRD ROW from left to right:\n1 big armored hermit cat snail wearing thick golden spiral armor, orange kitten head, cat ears with white tips, two tiny claws and two eye stalks.\n2 collectible snail with a translucent pink and pale aquamarine crystal glass shell with sparkles.\n3 collectible snail with a deep violet GALAXY spiral shell of gold stars and a crescent moon on top.\n4 collectible clockwork snail, shiny copper and teal mechanical shell with brass gear and little steam chimney. \nAll 12 creatures isolated. No caption. Keep recognizable yellow snail body on all. EXACTLY FOUR COLUMNS THREE ROWS transparent PNG.",
+        "sha256": "6251ed3d6db68f7a9fbf168520c5920028d88780b6d1361fee6290a0bdd19a26",
+        "at": "2026-12-12T10:55:39.669Z"
+      },
+      "derivedFrom": "gen/snail/plain.png"
+    },
+    {
+      "path": "gen/geckos.png",
+      "kind": "sprite",
+      "size": {
+        "w": 1448,
+        "h": 1086
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Create a transparent game sprite sheet for a new original pixel-art game about a GECKO sneaking past the sleeping orange cat in the attached art. Use the reference solely for the chunky adorable orange cat's face, stripe colors and crisp hand-pixelled style. No platform, no scenery, no lamp. Make ONE LANDSCAPE 4:3 PNG with transparent background, a perfectly even 4 columns by 3 rows sprite atlas. Twelve isolated characters each inside an imaginary separate square cell; neither touching nor overlapping. Leave at least 9% transparent margins in EACH cell. Absolute even grid aligned with cell centers. ALL characters are side view from slightly above, all facing RIGHT, same lighting upper left. Magnificent clean vibrant 16 bit pixel game icons. Dark aubergine outer contour, stepped pixel clusters, limited palette, rim light, powerful readable graphic silhouettes even at 42px. \nTOP ROW ONLY 4 GECKO sprites. A plump miniature adorable MINT GREEN GECKO, huge round shining yellow and black eyes, wide happy smile, four little wide suction pad toes, bright yellow cheek and belly, small scarlet neckerchief, big curled blue-tipped turquoise striped fat tail. \nCell 1: the mint gecko alert on four legs full tail curving to left. Cell 2: same gecko running, back legs extended with curved blue tip tail. Cell 3: exact same gecko but it has shed its entire tail safely, NO tail, a round smooth tiny rump, compact. Cell 4: just one separate FAT CURLED BLUE TIPPED GREEN STRIPED GECKO TAIL, banana shaped. Magical shedding, bloodless, cute.\nMIDDLE ROW ONLY orange TABBY CAT from reference in 4 full body poses. Oversized round head, white muzzle chest and paws, expressive golden eyes, big fluffy striped tail curled up behind on left, orange plush doughy body. No backdrop. Facing right. 1: Standing curiously, one forepaw lifted. 2: stepping forward in a walk cycle, forepaw stretched, turned slightly towards viewer. 3: crouched down, ears pointed forward, eyes wide, ready to spring. 4: LEAPING, both forepaws out, extended midair to right, playful.\nBOTTOM ROW: Cell 1 same cat sleeping curled up in ball. Cell 2 same cat sitting upright wide startled eyes, flustered face. Cell 3 same original lime gecko with orange cat ears and bright amber striped kitten tail, smiling. Cell 4 original gecko variant in cool blue with two translucent butterfly wings and a shimmering violet tail.\n12 separate assets: COUNT FOUR columns, THREE rows. No typography, no dividers, no frame, absolutely transparent PNG with no opaque background, no ground shadows, no terrain.",
+        "sha256": "5446e13fb3760e6817b41d46f968ee52b1cda0e75272867cb4b3074f7016f3d7",
+        "at": "2026-12-12T11:41:31.726Z"
+      },
+      "derivedFrom": "gen/cast/yawn.png"
+    },
+    {
+      "path": "gen/nightshop.png",
+      "kind": "backdrop",
+      "size": {
+        "w": 1672,
+        "h": 941
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Create the title-screen illustration for an original indie pixel art stealth game, using only the attached illustration's original chubby marmalade tabby cat and crisp chunky 16-bit style as reference. Wide cinematic landscape 16:9 splash painting, no typography at all. A lush post-apocalyptic nighttime convenience store reclaimed by nature. In a pool of light on the lower middle, our tiny smiling mint-green gecko hero with huge sparkly gold and black eyes, wide suction cup toes, bright yellow belly and red scarf, curly striped turquoise tail with a blue tip, carries a glowing yellow mango-like fruit. It is being watched mischievously by an ENORMOUS fluffy orange kitten with white muzzle and white paws, glowing honey eyes, partly hidden behind a counter in the CENTER RIGHT, near 65 percent across the image, filling a glorious amount of the scene. Kitten playful, not frightening. Their eyes meet. An indigo moonlit broken skylight, swaying blue vines, dust motes, hanging fluorescent tube lights, stacked cans of food, luminous mint mushrooms and exotic electric blue plants growing between cracked tiled aisles, abandoned till, and long slanting puddle reflections. Teal navy evening shadows and contrasting golden-orange glow. Deliberately keep the LEFT upper third dark and calm as visual breathing room for an overlay to be placed later. Place the gecko at x=51% y=65%, big enough to see, cat at x=67% y=40%. Background extends to every edge. Full bleed. Bottom 17% mostly dark puddly tiles and reflections. Crisp pixel art with defined blocky stair steps and clusters, handmade retro adventure 16-bit game key art, no soft painting, meticulous highlights, dark ink outlines, beautiful light. No writing, zero text, no logo, no buttons, no UI, no borders or watermarks.",
+        "sha256": "b67c5de2c47b3d3f70ea0d5727f0a39f8fc06d22ecaf489d17fae9c7652d2c22",
+        "at": "2026-12-12T11:42:35.200Z"
+      },
+      "derivedFrom": "gen/cast/yawn.png"
+    },
+    {
+      "path": "gen/bloom.png",
+      "kind": "sprite",
+      "size": {
+        "w": 1536,
+        "h": 1024
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Create ONE new original TRANSPARENT BACKGROUND 3 columns by 2 rows pixel-art character sprite sheet PNG, aspect ratio 3:2 landscape. Use the top-left gecko of the reference as the main character. Ignore every cat and every other element of the reference, draw ONLY SIX individual GECKOS. All are the same adorable tiny lime green gecko with enormous shiny round honey eyes, a cheerful golden yellow muzzle, four sticky padded feet, red neckerchief flowing left. Slightly high side view, facing RIGHT. Exquisitely crafted chunky pixel art, visible snapped pixel clusters, dark aubergine strong outline, hand placed rim light and glints. Exciting unique readable silhouettes at tiny scale, professional game sprite art. Six complete isolated characters of matching scale in an INVISIBLE PERFECT 3 columns by 2 rows grid. Each cell has equal space. Center each character and leave transparent space around entire silhouette. NO borders, no type, no markings, no UI, no background or ground shadows. \nThe TOP ROW shows three evolutions of this gecko with distinctive body parts. TOP LEFT: a gecko with a magnificent thick curled luminous cobalt and turquoise forked tail with TWO visible large gold star-shaped tips like two shooting stars. TOP MIDDLE: a mossy forest gecko with giant chubby irresistible oversized mint sticky toes, tiny leaf crest on head and fern fronds on its tail. TOP RIGHT: a flying bright green gecko with a wide open pair of magnificent orange and coral pink feather glider wings tipped cream, airy leaping silhouette. \nThe BOTTOM ROW shows the SAME THREE in the same order, evolved magically a second time. Keep the gecko face, red scarf, shimmering added luminous white & golden details and sparkling high-contrast outlines. BOTTOM LEFT: a radiant star gecko with huge bright blue galaxy tail sprouting THREE gold star tips curled up. BOTTOM MIDDLE: a gecko in a gorgeous mint-green flowering leafy crown with light pink flowers and oversized sticky toes, leafy curled tail. BOTTOM RIGHT: a flying gecko with giant golden phoenix wings tipped red and two very long ribbon-like tail feathers. Each is separate. No text. Transparent canvas.",
+        "sha256": "92490a0e7e145acbfc0a20444820d5d712ee651ebd0bf4767e4ea2e1af9b19f8",
+        "at": "2026-12-12T12:25:42.870Z"
+      },
+      "derivedFrom": "gen/geckos.png"
+    },
+    {
+      "path": "gen/colony.png",
+      "kind": "background",
+      "size": {
+        "w": 1672,
+        "h": 941
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Paint an entirely new wide 16:9 full bleed launch-screen pixel illustration for a different chapter of this same original game. Reference is ONLY for lighting, palette, cute heroic eyes and chunky super detailed 16-bit pixel style, no cat, no gecko, no snail, no humans, no text. Tiny ant's-eye low camera looking down a dramatic long diagonal of a branch bridging surging floodwater inside a ruined, overgrown corner shop. Radiant gold against deep navy and teal. Centerpiece in the MIDDLE-RIGHT of the image, at x=60%, y=48%: a CLOSE-UP, extremely lovable heroic fluffy scarlet-orange cartoon ANT leader wearing a bright mint-teal scarf flying left, shiny amber-tipped elbowed antennae, large shining golden dark eyes, smile, round red three-segment body, six tiny black limbs. It is marching to the RIGHT at the front of a rescue team, the others smaller in perspective. In the center at least THREE smaller bright scarlet worker ANTS, cheerful determined cuties working together as they lift one huge glowing golden acorn-like seed over their heads with a fresh two-leaf luminous green sprout at the top. Each ant is readable. A line of tiny red ants from the LEFT background forms a living chain over an extremely narrow curved tree twig above brilliant rushing water. Another cute ant in a leaf boat. A giant bright turquoise blue dragonfly curiously approaching in the upper RIGHT. Enormous raindrops, splashes, firefly specks, blue bioluminescent plants, cans on overgrown shelves and a worn-out cash register in background. The rain and golden light shine through fallen roof panels. An enchanting sense of scale, adventure and teamwork, breathtaking atmospheric depth. Bold composed silhouettes and crisp stepped pixels and clusters, dramatic highlights. Intentional quiet negative space of DARK BLUE ruined shadow at UPPER LEFT x=0-43%, y=0-45% reserved for a title to be added later, keep the whole bottom 24% dark water and reflections for programmatic buttons. Main red ants and gold seed very large within the middle 32-82 percent width, above bottom quarter. Do not draw any letters, borders, text, typography, signature, logo, UI or watermark.",
+        "sha256": "bf3158aaec1cf86c50b3f00fb6baa92935bd1e20fc01a9c5b5bcd94e8a267e46",
+        "at": "2026-12-12T13:02:21.674Z"
+      },
+      "derivedFrom": "gen/nightshop.png"
+    },
+    {
+      "path": "gen/creek.png",
+      "kind": "background",
+      "size": {
+        "w": 1254,
+        "h": 1254
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Design an EMPTY top-down playable map BACKGROUND texture in lush 16-bit detailed handheld pixel art, matching the saturated chunky color palette and blocky pixel style of this original ant adventure illustration. EXACTLY SQUARE image 1:1. ORTHOGRAPHIC OVERHEAD top-down flat plan view, NO horizon or sky. A quiet dark open mossy cobblestone playfield on both banks, a luminous turquoise river flows from left to right horizontally across the EXACT MIDDLE of the image. Upper water edge at 40% image height, lower edge at 59%. The river is nearly straight horizontally with natural wiggly edges, open blue center with cyan ripples, no crossings. Above AND below this narrow river are big OPEN areas of dark muted teal and forest green earth, low contrast mottled mossy stone slabs and small specks of grass, generous empty walking space for placing game pieces later. Fine moss and roots at the water edges. Only along the extreme outer 7% border of the square frame, lavish mini details of an overgrown flooded abandoned grocery shop seen by an ant: cozy glowing cyan miniature mushrooms, ferns with blue luminous tips, little bright mint leaf clusters, violet and pink flowers, a few dropped shiny pop can tabs, broken terracotta shards, golden firefly pinpricks. Warm golden shafts of soft evening light from top right across cool atmospheric shadowy tones, sparkling highlights and intricate, precise pixel clusters. Keep the entire middle clear. No characters, no insects, no central items, no bridges or roads, no structures, no markings, no UI, no panels, no frames, no writing, no letters. This is a quiet low contrast background for placing high contrast sprites. High fidelity tiled pixel art without visible grids.",
+        "sha256": "0ae0c5fbe98e8d7f472b4e892598aadbc2ec44b9bbff994ce5b7450d4f6d89fb",
+        "at": "2026-12-12T13:02:21.725Z"
+      },
+      "derivedFrom": "gen/colony.png"
+    },
+    {
+      "path": "gen/ants.png",
+      "kind": "sprite",
+      "size": {
+        "w": 1448,
+        "h": 1086
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Create one original transparent PNG cutout sheet of game sprites, matching the adorable scarlet red ants with yellow antenna tips in the reference, same detailed 16-bit chunky pixel art. LANDSCAPE 4:3. EXACTLY 12 separated individual game sprites. Lay them out in a PERFECT GRID OF FOUR COLUMNS AND THREE ROWS. Imaginary square equal cells, center every sprite in its own square with 9% empty padding. No border, no shadow circles, no scenery, no text or numbers on the sheet. Every element against complete transparency. Thick dark aubergine outlines, high contrast, pixel clusters, legible at small size. Friendly heroic chibi faces and anatomy. IMPORTANT: show each of the following objects exactly once, filling its own cell, clearly separated. \nTOP ROW of FOUR single scarlet ants, facing RIGHT, side view slightly from above. 1. Leader red ant with glowing antenna tips, bright aqua scarf and big golden eyes, walking. 2. Happy red worker ant with no scarf, running. 3. Worker ant lifting both hands upward to support a load, no object in hands. 4. Builder red ant with a yellow acorn-cap helmet. \nMIDDLE ROW of FOUR distinct cutouts. 1. A cute little red baby lost ant with a pale blue tear, looking up, no scarf. 2. A huge luminous warm golden acorn with twin green sprout leaves like the reference, only the acorn. 3. A curvy large vibrant green leaf boat raft, boat only. 4. One glowing translucent cream ant egg cocoon with a tiny curled-up sleeping pink baby ant inside, like a pearl. \nBOTTOM ROW of FOUR items. 1. A cool giant friendly turquoise blue dragonfly wings spread, golden eyes. 2. An amber glowing ornate miniature lamp made of fireflies in a blue glass jar. 3. A little cozy mossy mushroom ant house with a glowing round golden door and a red cap roof, big enough to read. 4. A charming winged scarlet ant queen with a tiny golden leaf crown, iridescent wings and aqua scarf. Make a pure asset sheet for these 12 sprites only. No ant or prop may touch another.",
+        "sha256": "bf483007251fd6538e4fa5e03307cb061be9dae72b70bb2036ec7c57a13f7452",
+        "at": "2026-12-12T13:02:21.776Z"
+      },
+      "derivedFrom": "gen/colony.png"
+    },
+    {
+      "path": "gen/midnight.png",
+      "kind": "background",
+      "size": {
+        "w": 1672,
+        "h": 941
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "A richly detailed original 16-bit pixel art game title-screen BACKGROUND for a cozy post-apocalyptic adventure. Ultra wide landscape 16:9. NO WORDS, no letters, no number, no logo, no UI. A single extremely charming round chibi chestnut-brown little roach mascot with two long exuberant black curly antennae with warm gold tips, huge dark twinkling eyes, warm apricot face, rosy cheeks, adorable joyful grin, shiny caramel segmented oval shell, stubby feet and mittens, a vivid mint-turquoise scarf streaming, is sprinting to the RIGHT while hugging a giant small triangular wedge of luminous golden Swiss cheese. Three-quarter side/front view, readable. Dynamic swooping highlights. It is a lovely toy-like bug, not a realistic insect. Center its face at 66% from left, 44% down. Its feet are at 66% height, body 45% image height. From a miniature bug's eye level. In the background there is a dramatically huge traditional straw broom sweeping from upper right scattering dazzling crumbs and stars, beam of warm refrigerator light in a whimsical flooded abandoned Japanese corner store at midnight. Chunky wooden floorboards reflecting honey and turquoise neon, dark shadowy wrappers, discarded can with sprouting luminous leaves and mushrooms, hazy tiny shelves in the dark. The LEFT 42 percent of the frame ABOVE CENTER must be tranquil dark indigo wall for later overlay text, DO NOT put any text there. Bottom 25% can be dark luminous wood reflections for future UI. Strong silhouette. Super-polished crisp pixel art, sharp chunky stepping clusters, high contrast, thick ink outlines, jam-packed beautiful pixel detailing, electric aqua and amber rim light, midnight blues and plum shadows. Cute and funny, never creepy, no people, no other animals or bugs, no text anywhere.",
+        "sha256": "40b678068655e0d64928a2b8e7126372b77c19a46c4687db1be1467ff6510d3f",
+        "at": "2026-12-12T14:16:49.858Z"
+      }
+    },
+    {
+      "path": "gen/pantry.png",
+      "kind": "background",
+      "size": {
+        "w": 1254,
+        "h": 1254
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "A perfectly square background tile texture for a premium 16-bit top down pixel art game. STRICT ORTHOGRAPHIC TOP DOWN VIEW looking vertically down at one flat playable floor, square framing. Cozy overgrown postapocalyptic little convenience store at night, from the scale of a very tiny bug. Center is the FLOOR. Cool dark midnight blue and petrol teal, broad old dark wooden floorboards running horizontally with thin blue seams, worn and subtly dotted with tiny nailheads, hairline cracks, little interspersed azure damp glints and warm gold reflected flecks. Sense of a vibrant rainy midnight. The playable empty flat wood floor occupies the whole image all the way to its very edges. Keep the whole central 85% dark, low contrast and calm, enough light to see subtle wood grain, perfectly flat. Frame the edges lightly and ONLY in the outer 5% with small cropped glimpses of moss, teal bioluminescent mushrooms and luminous sprigs, chipped copper hot pipes, screws, a piece of discarded ramen packet, glints of gold at the extreme corners. Hand crafted vibrant pixel art clusters, chunky edges, dithered texture with luscious highlights and pooling shadows like a beautiful polished retro adventure RPG, no brushwork. No characters, no food or objects on the floor, no bugs, no light beam, no obstacles in the playfield, NO HUD NO TEXT NO LETTERS NO NUMBERS NO symbols. Entire background, top down square.",
+        "sha256": "333b5f207656ec84bad5d450cf79b23133a51a647b88bfe748355bb46c21f793",
+        "at": "2026-12-12T14:16:49.863Z"
+      }
+    },
+    {
+      "path": "gen/roaches.png",
+      "kind": "sprite",
+      "size": {
+        "w": 1448,
+        "h": 1086
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Use the attached title art only for the cute roach protagonist design and delightful saturated 16 bit pixel style. Build ONE TRANSPARENT PNG pixel-art game atlas 4 columns x 3 rows of exactly 12 separate single upright FULL sprites. Overall width:height 4:3. Isolated on complete transparency, all cutouts with ink dark plum outlines and vibrant highlights. No shadows or backdrop, no text, labels, grid lines, or panels. Each sprite fits comfortably in its own equally spaced square cell centered on the grid, with 12 percent clear transparent padding all around, nothing touching. Exaggerated adorable emotive charm. \nTOP ROW: Four frames of exactly the same little chestnut caramel roach with a mint turquoise scarf, curly gold tipped antennae. No cheese held! 1. hero walking RIGHT, one foot forward, big bright open eyes, joyful. 2. hero walking RIGHT, opposite foot forward looking alert. 3. hero playing dead lying completely on its back with feet sticking up to sky, tongue and silly X eyes, very funny. 4. hero soaring RIGHT with large gleaming translucent teal wings unfolded. \nMIDDLE ROW: Four prop sprites viewed from a little above. 1. A single large glittering triangular wedge of yellow Swiss cheese. 2. A round green soda bottle cap collectible with a golden star in center. 3. A cute little wooden shipping box sealed with coral red tape, top view. 4. An upright purple tin trash pail full of leafy wrappings spilling out.\nBOTTOM ROW: 1. A single short wooden sweeping broom with wide golden straw head pointing down, red binding. 2. A teal circular ventilation pipe entrance embedded in a little ivy, black hollow center, green neon rim, front view. 3. A single upright violet-blue fizzy potion soda bottle with mint cork. 4. A small glowing pink strawberry cream cupcake with wings.\nMaintain closely matching style & colors of reference mascot. Each of the 12 items a separate cutout.",
+        "sha256": "2f0e2e0bf40761b202cc6e779e140b1f0de36b974cd79b9889a1c78fc5ed458a",
+        "at": "2026-12-12T14:16:49.867Z"
+      },
+      "derivedFrom": "gen/midnight.png"
+    },
+    {
+      "path": "gen/rise.png",
+      "kind": "background",
+      "size": {
+        "w": 1672,
+        "h": 941
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Create a magnificent original cinematic 16 bit pixel art GAME LAUNCH SCREEN ILLUSTRATION, full bleed ultra wide horizontal 16:9. No words, no labels, no text, no UI. Use attached sprites as references for the FOUR exact original cute characters, redraw them as a dynamic group in one scene. Only one of each, all faces clearly visible, expressive and joyous. Theme: a rooftop reunion at daybreak after flood in a lush postapocalyptic little corner store world. Above the flooded city, the four tiny friends stand close around a magical warm glowing golden acorn with TWO sprouting luminous mint leaves, on a little island of old verdigris rooftop tiles with glowing flowers. They face the viewer and the seed, eyes filled with wonder. Lower left of group: golden yellow snail with turquoise spiral shell and two large happy eyestalks like reference 1. Upper left of group: lively lime green gecko with red neckerchief and fat curly striped green blue tail as in top left of reference 2. Upper right of group: a smiling rounded caramel roach with a mint green scarf, two curled antennae with yellow tips, rosy face and little hands like first hero in reference 4, holding a yellow triangle of cheese. Front right of seed: little scarlet red ant with turquoise scarf, gold tipped antennae from top left of reference 3, one arm raised in delight. Bright thick plum outlines, finely crafted chunky pixel clusters, beautiful sparkling rim light, volumetric rays, dithered detail. Important composition: group is strongly RIGHT weighted, centered at x=68%, with the seed in the middle of the friends. Keep ALL faces between x=48% and x=86%, y=23% and y=65%. Characters large enough to be the focal point. Keep the LEFT 40% of the entire painting as dark calm negative space for the future title: deep midnight violet and navy fading into a panorama of tiny rain-soaked urban silhouettes, lit windows, hanging vines, a few twinkling warm fireflies. A brilliant peach and golden sunrise at upper RIGHT, purple and pink clouds, aquamarine horizon. BOTTOM 25% of scene below the heroes has dark teal shadowed roof texture and cascading leaves for future buttons. No other characters. No birds, no cats. Not a sprite sheet. No logos or writing of any kind. Vibrant, touching, lovable and adventurous.",
+        "sha256": "d48039f7ea713d5736dfbe0850988c962de49623709b3fd1f07b6574123fe715",
+        "at": "2026-12-12T15:42:26.734Z"
+      }
+    },
+    {
+      "path": "gen/rooftops.png",
+      "kind": "sprite",
+      "size": {
+        "w": 1448,
+        "h": 1086
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "Handmade 16 bit adventure game pixel art SPRITESHEET. Exactly 12 different standalone single sprites on pure transparent background, alpha PNG. Perfect 4 columns by 3 rows, equally sized square cells, width:height 4:3 landscape. All individual elements centered in their own cells with 11% transparent padding on every side. Never overlapping, no shadows behind, no words, no lettering, no grid, no frames. Gorgeous readable video game pieces, chunky stepped pixel clusters and thick dark plum pixel outlines, rich crisp saturated color, soft highlights, tiny glints. Slightly overhead front view for a top-down board game, not isometric. Postapocalyptic rooftop garden above the rain. \nFirst row from left to right: 1. Single glowing amber magic acorn with two large green sprout leaves on top, golden cap, faceted gold kernel. 2. Cozy little teal-roofed greenhouse with a glowing golden round open doorway, glass panes, twinkling flowers, brass chimney. 3. A charming tiny lit firefly jar in sunny amber and cobalt blue tied with a gold star ribbon, cork top. 4. A pretty round bright lime floating lily pad seen from above with a tiny pink lotus off to the side.\nSecond row left to right: 1. A large round stone and gold button with one simple brilliant orange cat paw print embossed at center. 2. Teal and warm yellow little mechanical wooden winch with a spool of wound rope and a large gold anchor emblem. 3. A compact old brass street lamp, bright sorbet yellow bulb with top little rusty roof, a yellow and black striped hazard base under it. 4. Round dark sewer pipe mouth with chunky teal metal rim ringed by violet flowers, seen from slightly above.\nThird row left to right: 1. a chunky square wooden shipping crate tied with bright red straps. 2. a single section of a tiny simple wooden plank footbridge with rope edges across a narrow gap, vertical orientation extending top to bottom. 3. a single square chunky gray-blue stone block with glowing cyan moss and a clump of pink flowers on it. 4. a big luminous pink and gold wildflower with a sunny center and two turquoise leaves. \nMake all twelve objects equally spaced, 4 columns and 3 rows, bright and well separated with clear silhouettes, exquisite hand-crafted pixel art, game ready. No people or animals.",
+        "sha256": "3015a7c920d755c921412d4dd07d91ead003de25166b4178179db1911cc5047f",
+        "at": "2026-12-12T15:42:26.892Z"
+      }
+    },
+    {
+      "path": "gen/dawn.png",
+      "kind": "background",
+      "size": {
+        "w": 1672,
+        "h": 941
+      },
+      "source": {
+        "kind": "generated",
+        "provider": "image_gen",
+        "prompt": "A visually gorgeous handcrafted 16-bit pixel art landscape background for a cozy miniature post-apocalyptic game. Wide horizontal landscape 16:9, a panoramic view across a city of flooded shops and ramshackle rooftops transformed into fairy gardens. Midnight indigo violet at top turning into turquoise then apricot and peach sunrise glow on the horizon on the right, scattered stars fading away, luminous clouds, beautiful distant layers of chunky high rises and antennas, faint raindrops and a gleaming dark canal of rainwater winding down the center. Detailed blue metal roofs and vines and luminous flowers on the left and right, a few lit little windows, sagging light strands of gold bulbs and telephone wires ONLY toward the outer edges. Wet rooftop railings covered with moss, luminous green foliage and orange wildflowers on near dark foreground corners. A few distant lit greenhouses perched on rooftops. Whimsical hopeful and adventurous. Keep the center 45% across calmer, lower contrast smooth darker water in center and lower center to be partially covered by a playable game board. Dark outer corners, high saturation aqua glints. Fascinating little details, precise stepped pixel clusters, crunchy sharp pixels, finely dithered retro pixel edges. Whole landscape as a single scene, no borders. IMPORTANT NO TEXT anywhere, no letters, no billboard writing, no UI of any kind. No people or creatures.",
+        "sha256": "067db4bc6b6fed0b7284cd7133fd0f4ef1590a838aa959504a7c72135848d7b8",
+        "at": "2026-12-12T15:42:27.054Z"
+      }
+    }
+  ],
+  "artReview": {
+    "anchor": "gen/keyart.png",
+    "bindings": [
+      {
+        "role": "backdrop",
+        "path": "gen/flood.png",
+        "at": [
+          "opening",
+          "contact"
+        ]
+      },
+      {
+        "role": "cast",
+        "path": "gen/cast/sleep.png",
+        "at": [
+          "opening"
+        ]
+      },
+      {
+        "role": "cast",
+        "path": "gen/cast/yawn.png",
+        "at": [
+          "contact"
+        ]
+      },
+      {
+        "role": "prop",
+        "path": "gen/props/tin.png",
+        "at": [
+          "opening",
+          "contact"
+        ]
+      },
+      {
+        "role": "cast",
+        "path": "gen/snail/plain.png",
+        "at": [
+          "opening"
+        ]
+      },
+      {
+        "role": "cast",
+        "path": "gen/snail/spring.png",
+        "at": [
+          "contact"
+        ]
+      }
+    ]
+  }
+}

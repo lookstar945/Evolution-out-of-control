@@ -1,0 +1,5 @@
+* text=auto eol=lf
+web-v50/** -text
+*.html -text
+tools/game-anything-LICENSE.txt -text
+game/** -text
